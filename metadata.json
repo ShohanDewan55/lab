@@ -1,0 +1,6 @@
+{
+  "name": "Math & Science Visual Lab",
+  "description": "Interactive mathematics, physics, waves, fractals, and molecular chemistry visual laboratory powered by FastAPI, NumPy, SciPy, SymPy, and Matplotlib.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
